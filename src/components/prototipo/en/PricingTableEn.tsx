@@ -15,7 +15,7 @@ const plansDataEn = [
     result: "Launch with an engineered page focused on turning visits into qualified inquiries.",
     price: "USD 200",
     originalPrice: "USD 350",
-    promoBadge: "2 slots left in November",
+    promoBadge: "2 slots left this month",
     pricePrefix: "Fixed rate",
     term: "7 to 10 business days",
     recommended: false,

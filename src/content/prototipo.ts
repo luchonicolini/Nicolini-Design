@@ -37,7 +37,7 @@ export type ProjectType = (typeof projectTypes)[number];
 export const heroSheet = [
   { label: "Alcance", value: "Landing · Web corporativa · Tienda · Sistema" },
   { label: "Plazo", value: "7 a 10 días hábiles" },
-  { label: "Precio", value: "USD 200 · 2 cupos disponibles en noviembre" },
+  { label: "Precio", value: "USD 200 · 2 cupos disponibles este mes" },
   { label: "Anticipo", value: "25% al iniciar · Saldo contra entrega aprobada" },
   { label: "Entrega", value: "Dominio (.com) y accesos 100% a tu nombre" },
 ] as const;

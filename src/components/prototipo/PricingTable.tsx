@@ -16,7 +16,7 @@ const plansData = [
     result: "Salir con una página enfocada en convertir visitas en consultas.",
     price: "USD 200",
     originalPrice: "USD 350",
-    promoBadge: "2 cupos en noviembre",
+    promoBadge: "2 cupos este mes",
     pricePrefix: "Precio cerrado",
     term: "7 a 10 días hábiles",
     recommended: false,

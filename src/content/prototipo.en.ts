@@ -35,7 +35,7 @@ export type ProjectTypeEn = (typeof projectTypesEn)[number];
 export const heroSheetEn = [
   { label: "Scope", value: "Landing · Corporate web · Store · Custom system" },
   { label: "Turnaround", value: "7 to 10 business days" },
-  { label: "Price", value: "USD 200 · 2 slots left in November" },
+  { label: "Price", value: "USD 200 · 2 slots left this month" },
   { label: "Deposit", value: "25% to start · Balance upon approved delivery" },
   { label: "Handover", value: "Custom domain (.com) and 100% credentials in your name" },
 ] as const;
